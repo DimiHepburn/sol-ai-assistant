@@ -1,0 +1,17 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+.venv/
+
+# API keys
+**/api_key*
+**/secret*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
